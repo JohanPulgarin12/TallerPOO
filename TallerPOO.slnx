@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Backend/Backend.csproj" />
+  <Project Path="TallerPOO.Tests/TallerPOO.Tests.csproj" />
+  <Project Path="TallerPOO/Frontend.csproj" />
+</Solution>
